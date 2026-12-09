@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `veil` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # veil
 
 **Generic errors to clients, detail to the server log — error information leakage proven blocked both ways in CI.**
